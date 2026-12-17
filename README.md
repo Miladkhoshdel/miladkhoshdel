@@ -1,33 +1,17 @@
-# Hi, I'm Milad 👋
+# Hi, I’m Milad 👋
 
-Senior Backend Engineer focused on building reliable, scalable backend systems.
+**Senior Backend Engineer & Tech Lead | Python, Django, Fintech**
 
-I primarily work with Python and Django and have experience designing and
-operating high-throughput services, asynchronous processing systems, and
-financial integrations.
+I build backend systems for banking integrations, transaction reconciliation, and high-volume data processing. As a tech lead, I guide technical design, review code, and mentor engineers while staying hands-on.
 
-## 👨‍💻 About Me
+## Open-source contributions
 
-- 🐍 Senior Backend Engineer specializing in Python & Django
-- ⚙️ Interested in distributed systems, system design, and performance
-- 💳 Experience building fintech and banking integrations
-- 📈 Working with high-volume data processing and asynchronous workloads
-- 🌱 Currently learning Go and contributing to open-source projects
+- **[Django #21869](https://github.com/django/django/pull/21869):** Fixed a bug where form media assets with extra attributes could compare equal to plain path strings despite having different hashes. Added regression tests. Merged into Django’s main branch.
+- **[TheAlgorithms/Python #15318](https://github.com/TheAlgorithms/Python/pull/15318):** Removed a sorting step from the isogram check, making it 3.1× faster in my benchmark.
+- **[keon/algorithms #2772](https://github.com/keon/algorithms/pull/2772):** Fixed a longest-palindrome bug where inputs containing the algorithm’s separator character could produce incorrect results.
 
-## 🛠 Tech Stack
+## Core stack
 
-**Backend**
-Python · Django · Django REST Framework · Celery
+Python · Django · Django REST Framework · Celery · MySQL · PostgreSQL · Redis · RabbitMQ · Docker · Prometheus · Grafana
 
-**Data**
-PostgreSQL · MySQL · Redis · Elasticsearch · MongoDB
-
-**Infrastructure**
-Docker · Kubernetes · RabbitMQ · Kafka · Prometheus · Grafana
-
-**Currently exploring**
-Go
-
-## 🤝 Connect
-
-[LinkedIn](https://www.linkedin.com/in/miladkhoshdel)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/miladkhoshdel/)
